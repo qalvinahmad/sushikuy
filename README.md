@@ -1,33 +1,42 @@
-<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Sushikuy icon"></p>
-<h1 align="center">Sushikuy</h1>
-<p align="center">Sushi ordering where you pack your own box, square by square.</p>
+<p align="center"><img src="assets/icon.png" width="112" height="112" alt="SushiKuy icon"></p>
+<h1 align="center">SushiKuy</h1>
+<p align="center">Sushi ordering for phone and web. Turn the plate, add two extras, watch it get boxed.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Landing page"></p>
+<p align="center"><img src="promo.gif" width="300" alt="Choosing a plate, adding extras and boxing the order"></p>
+<p align="center"><a href="assets/promo.mp4">Watch the full video</a></p>
 
-> Menu, prices and allergens are sample data and payment is simulated. Halal status has not been checked.
+> This is a demo. There is no server: menu, prices, allergens and opening hours are sample data, payment is simulated, and broadcast messages stay on the same device. The app is not in any store.
 
-## Features
+## App
 
-- Pack 12, 20 or 30 squares
-- The kitchen receives exactly the same layout
-- Allergen information per item
-- App and landing page in Indonesian and English
+<p align="center"><img src="assets/previews/preview-2.png" width="820" alt="Plates on a circular track, and a tuna plate with extras"></p>
+<p align="center"><img src="assets/previews/preview-4.png" width="820" alt="Flash sales, and a cart with a voucher applied"></p>
+<p align="center"><img src="assets/previews/preview-5.png" width="820" alt="The plate going into a box, and order tracking with a sample map"></p>
 
-## Screens
+- Flash sales, bundles, and vouchers that explain why they cannot be used
+- Points, member levels, referral codes and order ratings
+- Delivery or pickup, now or scheduled
+- Order tracking, reorder, favourites and table booking
+- Allergen filter and kitchen notes
+- Indonesian and English
 
-<p align="center">
-<img src="assets/screen-2.png" width="410" alt="Filling the box">
-</p>
+## Web
 
-<p align="center">
-<img src="assets/screen-3.png" width="250" alt="App menu">
-<img src="assets/screen-4.png" width="250" alt="Packing a box">
-</p>
+<p align="center"><img src="assets/previews/preview-1.png" width="820" alt="Landing page"></p>
+<p align="center"><img src="assets/previews/preview-3.png" width="820" alt="Order page"></p>
 
-## Stack
+## Admin
 
-Expo, React Native, React, TypeScript.
+Stock and prices, flash sales, vouchers, order status, a sales summary and broadcast messages.
 
-## Source
+<p align="center"><img src="assets/previews/preview-6.png" width="820" alt="Writing a broadcast message"></p>
 
-The code is in a private repository.
+## Built with
+
+Flutter, React, TypeScript and Vite. The app and the web share one menu file and one set of pricing test cases.
+
+## Credits
+
+Photos by Tamas Pap, Mahmoud Fawzy, Luc Bercoth, Andraz Lazic and Thomas Marban on Unsplash, cut out and edited. Typefaces: Permanent Marker, Zen Kaku Gothic New and Barlow Condensed.
+
+The source code is in a private repository.
