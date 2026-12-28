@@ -3,7 +3,7 @@
 <p align="center">Sushi ordering for phone and web. Turn the plate, add two extras, watch it get boxed.</p>
 
 <p align="center"><img src="promo.gif" width="300" alt="Choosing a plate, adding extras and boxing the order"></p>
-<p align="center"><a href="assets/promo.mp4">Watch the full video</a></p>
+<p align="center"><a href="https://sushikuy.vercel.app">Try the web demo</a> (in Indonesian) or <a href="assets/promo.mp4">watch the full video</a></p>
 
 > This is a demo. There is no server: menu, prices, allergens and opening hours are sample data, payment is simulated, and broadcast messages stay on the same device. The app is not in any store.
 
