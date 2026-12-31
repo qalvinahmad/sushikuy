@@ -35,6 +35,18 @@ Stock and prices, flash sales, vouchers, order status, a sales summary and broad
 
 Flutter, React, TypeScript and Vite. The app and the web share one menu file and one set of pricing test cases.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
+## Source code
+
+The source code is kept in a **private repository**. It is available on request for hiring and
+client reviews.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
+
 ## Credits
 
 Photos by Tamas Pap, Mahmoud Fawzy, Luc Bercoth, Andraz Lazic and Thomas Marban on Unsplash, cut out and edited. Typefaces: Permanent Marker, Zen Kaku Gothic New and Barlow Condensed.
